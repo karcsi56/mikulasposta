@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mikulásposta – Északi-sarki Postaszolgálat</title>
+    <style>
+        /* Alapbeállítások és betűtípusok */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #f6f2e9;
+            color: #333333;
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.5;
+            padding: 30px 20px;
+        }
+
+        /* Központi konténer */
+        .container {
+            max-width: 780px;
+            margin: 0 auto;
+        }
+
+        /* Fejléc */
+        header {
+            margin-bottom: 18px;
+        }
+
+        .subtitle {
+            font-size: 0.78rem;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: #666666;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        h1 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 3.1rem;
+            color: #6b1d1d;
+            line-height: 1.15;
+            margin-bottom: 10px;
+        }
+
+        .intro {
+            font-size: 0.95rem;
+            color: #4a4a4a;
+        }
+
+        /* Elválasztó vonal */
+        .divider {
+            border: 0;
+            height: 2px;
+            background-color: #7c2323;
+            margin: 20px 0 12px 0;
+        }
+
+        /* Navigáció */
+        nav {
+            margin-bottom: 24px;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            color: #2f4f3e;
+            text-decoration: underline;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #6b1d1d;
+        }
+
+        /* Kártyák (szócikkek) */
+        main {
+            display: flex;
+            flex-direction: column;
+            gap: 22px;
+        }
+
+        .card {
+            background-color: #ffffff;
+            border: 1px solid #dfd7c8;
+            display: flex;
+            align-items: stretch;
+        }
+
+        .card img {
+            width: 245px;
+            height: 245px;
+            object-fit: cover;
+            display: block;
+            flex-shrink: 0;
+        }
+
+        .card-content {
+            padding: 24px 28px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .card-content h2 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 1.55rem;
+            color: #1f1f1f;
+            margin-bottom: 12px;
+        }
+
+        .card-content p {
+            font-size: 0.93rem;
+            color: #333333;
+            margin-bottom: 16px;
+        }
+
+        .role {
+            font-size: 0.9rem;
+            color: #444444;
+            margin-bottom: 18px;
+        }
+
+        .badge {
+            background-color: #eae4d7;
+            padding: 3px 8px;
+            font-size: 0.85rem;
+            color: #333333;
+            border-radius: 2px;
+            margin-left: 4px;
+        }
+
+        .btn {
+            display: inline-block;
+            align-self: flex-start;
+            background-color: #2c4c3b;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 8px 16px;
+            font-size: 0.88rem;
+            font-weight: 500;
+            transition: background-color 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #1e3529;
+        }
+
+        /* Üzenet a postáról doboz */
+        .info-box {
+            background-color: #e8dec8;
+            padding: 24px 28px;
+            margin-top: 26px;
+            font-size: 0.9rem;
+            color: #2b2b2b;
+        }
+
+        .info-box h3 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 1.35rem;
+            color: #1f1f1f;
+            margin-bottom: 12px;
+        }
+
+        .info-box p {
+            margin-bottom: 12px;
+        }
+
+        .info-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        mark {
+            background-color: #f3d266;
+            padding: 1px 4px;
+            color: #1f1f1f;
+        }
+
+        code {
+            background-color: #dcd1ba;
+            padding: 2px 5px;
+            font-family: Consolas, Monaco, monospace;
+            font-size: 0.88rem;
+            border-radius: 3px;
+        }
+
+        .info-box a {
+            color: #2c4c3b;
+            text-decoration: underline;
+        }
+
+        /* Lábléc (a drótváz alján látható elemek alapján) */
+        footer {
+            margin-top: 18px;
+            font-size: 0.85rem;
+            color: #555555;
+        }
+
+        footer a {
+            color: #2c4c3b;
+            text-decoration: underline;
+        }
+
+        /* Reszponzív nézet kisebb képernyőkre */
+        @media (max-width: 650px) {
+            .card {
+                flex-direction: column;
+            }
+            .card img {
+                width: 100%;
+                height: 220px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container" id="teteje">
+        <!-- Fejléc -->
+        <header>
+            <div class="subtitle">Északi-sarki Postaszolgálat</div>
+            <h1>Mikulásposta</h1>
+            <p class="intro">Egy boríték érkezett a Mikuláshoz. Kövesd végig a kívánság útját a válogatóasztaltól a szánig!</p>
+        </header>
+
+        <hr class="divider">
+
+        <!-- Navigációs menü -->
+        <nav>
+            <a href="#levelvalogato">Levélválogató</a>
+            <a href="#ajandekcsomagolo">Ajándékcsomagoló</a>
+            <a href="#szanrakodo">Szánrakodó</a>
+        </nav>
+
+        <!-- Fő tartalom: 3 kártya -->
+        <main>
+            <!-- 1. kártya -->
+            <article class="card" id="levelvalogato">
+                <img src="assets/levelek.jpg" alt="A Mikulás leveleket olvas a műhelyben">
+                <div class="card-content">
+                    <h2>Levélválogató</h2>
+                    <p>A Mikulás feltöri a <strong>piros pecsétet</strong>. A manók <em>utcánként</em> rendezik sorba a leveleket.</p>
+                    <div class="role">Feladatkör: <span class="badge">Válogatás</span></div>
+                    <a href="#teteje" class="btn">Tovább a szócikkhez</a>
+                </div>
+            </article>
+
+            <!-- 2. kártya -->
+            <article class="card" id="ajandekcsomagolo">
+                <img src="assets/csomag.jpg" alt="A Mikulás manói ajándékot csomagolnak a műhelyben">
+                <div class="card-content">
+                    <h2>Ajándékcsomagoló</h2>
+                    <p>A manók <strong>piros szalagot</strong> kötnek a dobozra. A névcímkét <em>csak ezután</em> csúsztatják a masni alá.</p>
+                    <div class="role">Feladatkör: <span class="badge">Csomagolás</span></div>
+                    <a href="#teteje" class="btn">Tovább a szócikkhez</a>
+                </div>
+            </article>
+
+            <!-- 3. kártya -->
+            <article class="card" id="szanrakodo">
+                <img src="assets/szan.jpg" alt="Rénszarvasokkal befogott szán a faház előtt">
+                <div class="card-content">
+                    <h2>Szánrakodó</h2>
+                    <p>A rakodók <strong>névsor alapján</strong> töltik meg a zsákokat. A legelső megálló csomagja kerül <em>legfelülre</em>.</p>
+                    <div class="role">Feladatkör: <span class="badge">Kézbesítés</span></div>
+                    <a href="#teteje" class="btn">Tovább a szócikkhez</a>
+                </div>
+            </article>
+        </main>
+
+        <!-- Üzenet a postáról szekció -->
+        <section class="info-box">
+            <h3>Üzenet a postáról</h3>
+            <p><mark>Kérjük</mark>, a borítékra írd rá a feladó nevét is!</p>
+            <p>A szócikkekhez az <code>&lt;a&gt;</code> elem vezet. A célcímet a <strong>href</strong> attribútum tárolja.</p>
+            <p>
+                <a href="mailto:posta@example.com">posta@example.com</a><br>
+                Északi-sarki postahivatal
+            </p>
+        </section>
+
+        <!-- Lábléc -->
+        <footer>
+            Készítette: a Mikulás postásai &middot; <a href="#teteje">Vissza a posta bejáratához</a>
+        </footer>
+    </div>
+
+</body>
+</html>
